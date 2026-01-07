@@ -1,0 +1,12 @@
+{
+    "temp_folder": "",
+    "detection_strategy": "Partial Hash",
+    "appearance_mode": "system",
+    "selected_directories": [
+        "V:/movies",
+        "W:/movies",
+        "Y:/plex/movies"
+    ],
+    "window_geometry": "1000x700+2340+127",
+    "window_position": null
+}
